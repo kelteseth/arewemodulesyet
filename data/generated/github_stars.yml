@@ -5,13 +5,12 @@
 ###############################################################################
 
 header:
-  generated_date: 1789720301
-  provider: ecosystems
-  repository_count: 1794
-  resolved_count: 1794
+  generated_date: 1796806618
+  provider: github
+  repository_count: 1851
+  resolved_count: 1851
 repositories:
   3mfconsortium/lib3mf: 310
-  4creators/jxrlib: 49
   a-alomran/sqlite_flux: 1
   a-e-k/canvas_ity: 616
   a4z/astr: 14
@@ -60,6 +59,7 @@ repositories:
   altseed/llgi: 28
   alugowski/poolstl: 34
   alugowski/task-thread-pool: 49
+  amadeusitgroup/amc: 38
   ambroise-leclerc/mdux: 44
   ami-iit/matio-cpp: 71
   aminroosta/sqlite_modern_cpp: 18
@@ -68,6 +68,7 @@ repositories:
   ampl/asl: 24
   ampl/mp: 254
   amrayn/licensepp: 437
+  amsozzer1/plusweb: 2
   an-dr/abcmake: 3
   an-dr/microlog: 170
   an-tao/drogon: 14280
@@ -82,18 +83,22 @@ repositories:
   ankurvdev/embedresource: 5
   anrieff/libcpuid: 539
   aomediacodec/libavif: 2178
+  aomediacodec/svt-av1: 146
   aotodev/sgl: 0
   aous72/openjph: 293
   apache/avro: 3306
   apache/brpc: 17599
+  apache/iceberg-cpp: 228
   apache/pulsar-client-cpp: 71
   apache/qpid-proton: 248
   apache/thrift: 10957
+  apache/tvm-ffi: 485
   apache/xerces-c: 161
   apache/zookeeper: 12801
   aparis69/marchingcubecpp: 48
   apolukhin/type_index: 21
   apple-oss-distributions/mdnsresponder: 398
+  apple/coremltools: 5472
   approvals/approvaltests.cpp: 339
   arashpartow/strtk: 143
   aravisproject/aravis: 1274
@@ -117,11 +122,13 @@ repositories:
   aruizs/unleash-client-cpp: 11
   arun11299/cpp-jwt: 436
   arun11299/cpp-subprocess: 564
+  asg017/sqlite-vec: 8294
   ashvardanian/numkong: 1887
   ashvardanian/simsimd: 1887
   ashvardanian/stringzilla: 3557
   asmaloney/libe57format: 191
   asmjit/asmtk: 258
+  assiduousengine/assiduousengine: 21
   assimp/assimp: 13187
   atliac/minitest: 0
   aubio/aubio: 3756
@@ -149,6 +156,7 @@ repositories:
   axiodl/lzokay: 34
   axiomatic-systems/bento4: 2504
   ayush272002/dotenv: 1
+  azhzx/xfvm: 8
   azure/azure-c-shared-utility: 116
   azure/azure-iot-sdk-c: 620
   azure/azure-sdk-for-cpp: 205
@@ -165,7 +173,6 @@ repositories:
   baresip/re: 186
   basedinc/libhat: 141
   baylej/tmx: 286
-  bazelbuild/bazel: 25853
   bbalouki/bbstrader: 15
   bbalouki/itchcpp: 7
   bdwgc/libatomic_ops: 452
@@ -190,6 +197,7 @@ repositories:
   bemanproject/utf_view: 20
   ben-strasser/fast-cpp-csv-parser: 2360
   benhoyt/inih: 3043
+  berkaysahiin/zeytin: 83
   berndporr/iir1: 778
   besser82/libxcrypt: 238
   bic-mni/libminc: 19
@@ -240,6 +248,10 @@ repositories:
   borglab/gtsam: 3679
   bowenfu/matchit.cpp: 633
   brailcom/speechd: 328
+  brainboxdotcc/dpp: 1402
+  brazier-tech/brazier: 42
+  brazier-tech/brazier-logger: 10
+  brazier-tech/brazier-orm: 10
   brechtsanders/xlsxio: 524
   brenocq/implot3d: 1264
   brevzin/rivers: 20
@@ -259,6 +271,7 @@ repositories:
   c42f/tinyformat: 560
   cadons/ctus: 6
   caltech-ipac/json5_parser: 5
+  calvinhxx/fluent-qt: 314
   cameron314/concurrentqueue: 12492
   cameron314/readerwriterqueue: 4608
   caomengxuan666/libgossip: 6
@@ -299,6 +312,8 @@ repositories:
   claytonotey/libsbsms: 39
   cleishm/frequency-cpp: 1
   cleishm/thermo-cpp: 0
+  clice-io/catter: 43
+  clice-io/clice: 2101
   clickhouse/clickhouse-cpp: 378
   client9/stringencoders: 137
   cliutils/cli11: 4448
@@ -325,6 +340,8 @@ repositories:
   colinrford/linearalgebra: 3
   colleagueriley/rgfw: 1878
   commonmark/cmark: 2031
+  compliatory/speclab: 26
+  condy-cpp/condy: 22
   confluentinc/librdkafka: 1049
   conorwilliams/libfork: 899
   coolprop/coolprop: 1069
@@ -332,8 +349,8 @@ repositories:
   coolprop/refprop-headers: 20
   copernicamarketingsoftware/amqp-cpp: 947
   copperspice/libguarded: 242
-  coruus/keccak-tiny: 106
   corvusoft/restbed: 2003
+  countly/countly-sdk-cpp: 34
   coveooss/hareflow: 10
   cpp-netlib/url: 61
   cpp-niel/mfl: 8
@@ -350,6 +367,7 @@ repositories:
   criticalstack/libevhtp: 456
   crossdb-org/crossdb: 260
   crowcpp/crow: 4956
+  crueter/jacinth: 0
   ctabin/libzippp: 457
   cthulhu-irl/parsi: 19
   cursey/safetyhook: 751
@@ -449,7 +467,6 @@ repositories:
   edouarda/brigand: 570
   eduard-permyakov/peredvizhnikov-engine: 745
   efficient/libcuckoo: 1744
-  effolkronium/random: 947
   efmsoft/logme: 13
   eisenwave/ulight: 44
   elalish/manifold: 2265
@@ -465,6 +482,7 @@ repositories:
   emberemu/hexi: 288
   emil-e/rapidcheck: 1103
   emilk/loguru: 1911
+  emminizer/osgqopengl: 8
   emoon/minifb: 1347
   emweb/wt: 1854
   engine3d-dev/audio-cpp: 2
@@ -494,7 +512,6 @@ repositories:
   facebook/mvfst: 1659
   facebook/openzl: 3180
   facebook/proxygen: 8381
-  facebook/rocksdb: 32090
   facebook/wangle: 3092
   facebook/yoga: 18909
   facebookexperimental/libunifex: 1716
@@ -509,6 +526,7 @@ repositories:
   fast-pack/fastpfor: 977
   fastfloat/fast_float: 2097
   fawdlstty/libfv: 137
+  fcf-framework/fcftest: 1
   felixguendling/cista: 2253
   felselva/mathc: 768
   ferd36/quaternions: 76
@@ -534,6 +552,7 @@ repositories:
   fraillt/bitsery: 1265
   frankheckenbach/ftgl: 32
   frankosterfeld/qtkeychain: 500
+  fraunhoferhhi/vvdec: 577
   fraunhoferhhi/vvenc: 1204
   fredemmott/magic_args: 65
   freerdp/freerdp: 13692
@@ -550,7 +569,6 @@ repositories:
   genyleap/genyconnect: 237
   gershnik/intrusive_shared_ptr: 26
   getml/reflect-cpp: 1936
-  getml/sqlgen: 198
   gflags/gflags: 3028
   ggml-org/ggml: 15364
   ggml-org/llama.cpp: 128419
@@ -573,7 +591,6 @@ repositories:
   google/cctz: 653
   google/cityhash: 1232
   google/cld3: 885
-  google/cppdap: 192
   google/cpu_features: 2617
   google/crc32c: 516
   google/double-conversion: 1193
@@ -636,6 +653,8 @@ repositories:
   hidefromkgb/gif_load: 80
   highfive-devs/highfive: 136
   hikogui/hikogui: 908
+  hlavacs/viennaphysicsengine: 54
+  hlavacs/viennavulkanengine: 172
   hoene/libmysofa: 175
   hoshimoe/nekoevent: 2
   hoshimoe/nekofunction: 3
@@ -655,6 +674,7 @@ repositories:
   hugoam/two: 1730
   huira-render/huira: 16
   hunspell/hunspell: 2585
+  huxerui/huxerui: 43
   hypengw/qcm: 185
   hyperrealm/libconfig: 1223
   i-curve/copypp: 1
@@ -668,6 +688,7 @@ repositories:
   ig-or/qwtw: 6
   ikalnytskyi/termcolor: 959
   ilobilix/kernel: 55
+  ilqvya/random: 954
   imageworks/pystring: 1088
   imagingdatacommons/libdicom: 39
   imakris/mexce: 6
@@ -691,7 +712,6 @@ repositories:
   intel/parallelstl: 776
   intel/tinycbor: 628
   intellabs/hexl: 269
-  intelrealsense/librealsense: 9010
   interactivecomputergraphics/trianglemeshdistance: 183
   intercept/interceptar: 29
   ipgeolocation/ip-geolocation-api-cpp-sdk: 0
@@ -703,6 +723,7 @@ repositories:
   itay-grudev/singleapplication: 1001
   ithewei/libhv: 7549
   ivafanas/sltbench: 150
+  j4niwzis/osu-cpp: 15
   jaegertracing/jaeger-client-cpp: 137
   jakub-kk/volumeidexfat: 0
   jamboree/bustache: 86
@@ -722,6 +743,7 @@ repositories:
   jfalcou/eve: 1361
   jgaa/restc-cpp: 645
   jhasse/poly2tri: 518
+  jhtrace/uni-algo: 5
   jiixyj/epoll-shim: 118
   jiixyj/libebur128: 490
   jimmyorourke/plotlypp: 147
@@ -731,6 +753,7 @@ repositories:
   jlblancoc/nanoflann: 2685
   jll63/yomm2: 382
   jmcnamara/libxlsxwriter: 1759
+  jmuehlig/perf-cpp: 207
   jncrmx/cutie-logs: 3
   jncrmx/xmbshell: 25
   joaoleal/cppadcodegen: 201
@@ -751,6 +774,8 @@ repositories:
   jsonrpcx/json-rpc-cxx: 284
   jstedfast/gmime: 144
   julialang/utf8proc: 1300
+  julixian/galtranslpp: 52
+  julixian/localeemulatorplus: 138
   jupyter-xeus/xeus: 963
   jupyter-xeus/xproperty: 51
   justasmasiulis/lazy_importer: 1763
@@ -800,11 +825,11 @@ repositories:
   khronosgroup/openxr-sdk: 1142
   khronosgroup/spirv-cross: 2512
   khronosgroup/spirv-headers: 354
+  khronosgroup/spirv-llvm-translator: 635
   khronosgroup/spirv-reflect: 871
   khronosgroup/spirv-tools: 1358
   khronosgroup/vulkan-extensionlayer: 172
   khronosgroup/vulkan-headers: 1086
-  khronosgroup/vulkan-hpp: 3789
   khronosgroup/vulkan-loader: 695
   khronosgroup/vulkan-tools: 491
   khronosgroup/vulkan-utility-libraries: 103
@@ -842,6 +867,7 @@ repositories:
   kubernetes-client/c: 188
   kunitoki/luabridge3: 388
   kvasir-io/mpl: 172
+  l-sun/hitagiengine: 64
   lamarrr/stx: 634
   lanceputnam/gamma: 494
   lastools/lastools: 1067
@@ -854,6 +880,7 @@ repositories:
   lcm-proj/lcm: 1203
   ldionne/dyno: 1006
   leadedge/spout2: 1006
+  leeter/winmtr-refresh: 97
   leethomason/tinyxml2: 5800
   lemire/fast_double_parser: 670
   lexbor/lexbor: 2087
@@ -899,7 +926,10 @@ repositories:
   libyal/libqcow: 62
   libyal/libvhdi: 147
   lieff/minimp3: 1901
+  light7734/light: 34
+  lightgbm-org/lightgbm: 19062
   lighttransport/nanort: 1119
+  liminode/time-shield-cpp: 2
   linux-audit/audit-userspace: 729
   linux-rdma/rdma-core: 2365
   lionkor/commandline: 95
@@ -948,6 +978,7 @@ repositories:
   macosforge/alac: 429
   madler/zlib: 7084
   magiblot/tvision: 3157
+  magilaweb/unblock-youtube-discord: 126
   maharmstone/ntfs2btrfs: 1219
   maharmstone/tdscpp: 15
   malaterre/gdcm: 399
@@ -1000,6 +1031,7 @@ repositories:
   matroska-org/libmatroska: 367
   mattconte/tlsf: 1585
   mattgodbolt/seasocks: 782
+  mattgodbolt/specbolt: 44
   mattiasgustavsson/libs: 2139
   max0x7ba/atomic_queue: 1894
   maxbachmann/rapidfuzz-cpp: 372
@@ -1022,6 +1054,7 @@ repositories:
   memononen/nanosvg: 2021
   memononen/nanovg: 5704
   mesonbuild/meson: 6633
+  meta/rocksdb: 32464
   mfontanini/cppkafka: 645
   michaelmiller-/sec21: 3
   michaelrsweet/mxml: 518
@@ -1045,15 +1078,16 @@ repositories:
   microsoft/directxtk12: 1748
   microsoft/dxut: 461
   microsoft/fx11: 477
+  microsoft/game-asset-conditioning-library: 42
   microsoft/gltf-sdk: 625
   microsoft/gsl: 6712
   microsoft/ifc: 76
   microsoft/inflatelib: 11
   microsoft/krabsetw: 801
   microsoft/kuku: 73
-  microsoft/lightgbm: 18751
   microsoft/linuxtracepoints: 42
   microsoft/mimalloc: 13367
+  microsoft/mpss: 9
   microsoft/msix-packaging: 1071
   microsoft/msquic: 4772
   microsoft/ndis-driver-library: 94
@@ -1075,6 +1109,7 @@ repositories:
   millforge/thread-pool: 2
   mindwerks/wildmidi: 245
   minio/minio-cpp: 223
+  mircomir/jxrlib: 6
   miso1289/asiochan: 31
   misteo/meojson: 155
   mit-spark/spatial-hash: 84
@@ -1103,6 +1138,7 @@ repositories:
   mreineck/pocketfft: 135
   msgpack/msgpack-c: 3347
   msteinbeck/tinyspline: 1351
+  munich-data-engineering/sqlgen: 205
   munt/munt: 808
   mutouyun/cpp-ipc: 2153
   mypaint/libmypaint: 380
@@ -1134,12 +1170,14 @@ repositories:
   netflix/vmaf: 5476
   netheril96/staticjson: 201
   nevergiveupcpp/obfuscxx: 77
+  ng-log/ng-log: 123
   ngcpp/proxy: 155
   nghttp2/nghttp2: 5049
   ngtcp2/nghttp3: 1137
   ngtcp2/ngtcp2: 1514
   ngtcp2/sfparse: 9
   nholthaus/units: 1056
+  nhuhuan/sba: 52
   nibanks/msh3: 67
   nickbruun/hayai: 362
   nickvisionapps/libnick: 7
@@ -1201,7 +1239,6 @@ repositories:
   ogrecave/ogre-next: 1380
   oir/barkeep: 229
   okdshin/picosha2: 756
-  oktal/pistache: 3473
   olafvdspek/ctemplate: 370
   oliora/ppconsul: 161
   oliora/samples: 63
@@ -1218,7 +1255,6 @@ repositories:
   openbluetoothtoolbox/simpleble: 1131
   opencollab/arpack-ng: 357
   opencv/ade: 65
-  opencv/opencv: 90792
   openethercatsociety/soem: 2062
   openigtlink/openigtlink: 120
   openmathlib/openblas: 7584
@@ -1241,6 +1277,7 @@ repositories:
   ornladios/adios2: 327
   orocos/orocos_kinematics_dynamics: 900
   ortclib/udns: 10
+  osamu620/openhtj2k: 50
   osdp-dev/libosdp: 194
   osgeo/libgeotiff: 219
   ospray/rkcommon: 21
@@ -1279,6 +1316,7 @@ repositories:
   philsquared/catch23: 37
   philsquared/clara: 652
   piscisaureus/wepoll: 1105
+  pistacheio/pistache: 3469
   pixaranimationstudios/opensubdiv: 3058
   pixaranimationstudios/openusd: 7489
   pjk/libcbor: 405
@@ -1314,7 +1352,6 @@ repositories:
   pytlab/gasol: 21
   pytorch/cpuinfo: 1187
   pytorch/kineto: 990
-  pytorch/qnnpack: 1552
   pytorch/tensorpipe: 285
   qcoro/qcoro: 587
   qgis/o2: 3
@@ -1344,34 +1381,37 @@ repositories:
   rakashazi/emu-ex-plus-alpha: 1194
   randy408/libspng: 843
   randygaul/cute_headers: 5065
+  rapidai/rapidocronnx: 381
   raysan5/raylib: 34723
   rbdl/rbdl: 702
   rbock/sqlpp11: 2622
-  rbock/sqlpp11-connector-mysql: 129
-  rbock/sqlpp11-connector-sqlite3: 74
   rbock/sqlpp23: 179
   rdbo/libmem: 1252
   rdiankov/collada-dom: 82
   reactive-extensions/rxcpp: 3208
   realm/realm-core: 1053
   realm/realm-cpp: 85
+  realsenseai/librealsense: 9131
   realtimechris/benchmarksuite: 21
   recastnavigation/recastnavigation: 7919
   recp/cglm: 3015
   red0124/ssp: 59
   redboltz/async_mqtt: 164
   redboltz/mqtt_cpp: 482
+  reddimus/kalshi-cpp: 118
   redfox20/recpp: 13
   redis/hiredis: 6685
   redorav/crstl: 78
   redorav/hlslpp: 1123
   redot-engine/draconicengine: 36
+  redstar/m2lang: 77
   renatogarcia/icecream-cpp: 740
   renderkit/embree: 2740
   renenyffenegger/cpp-base64: 1038
   renestein/rstein.asynccpp: 33
   reo7sp/tgbot-cpp: 1186
   repology/libversion: 131
+  rexarx/heliosengine: 8
   rgamble/libcsv: 206
   rhash/rhash: 730
   ricab/scope_guard: 205
@@ -1386,6 +1426,7 @@ repositories:
   rioki/libxmlmm: 14
   rioki/rsig: 1
   ripper37/libbase: 63
+  rjahanbakhshi/boost.taar: 3
   rmsalinas/dbow3: 570
   roaringbitmap/croaring: 1882
   roberthue/libnoise: 0
@@ -1416,6 +1457,7 @@ repositories:
   s-yata/marisa-trie: 633
   s9w/oof: 856
   sago007/platformfolders: 202
+  sahlberg/libnfs: 613
   sahlberg/libsmb2: 424
   samhocevar/portable-file-dialogs: 1092
   sammycage/lunasvg: 1209
@@ -1424,6 +1466,7 @@ repositories:
   samsung/rlottie: 1437
   samtools/htscodecs: 42
   samtools/htslib: 950
+  samuelmarks/c-str-span: 1
   sandermertens/flecs: 8669
   sandialabs/seacas: 189
   sandialabs/verdict: 39
@@ -1435,6 +1478,7 @@ repositories:
   sbg-systems/sbgecom: 32
   sbmlteam/libsbml: 55
   sccn/liblsl: 177
+  scinumtools/snt3: 3
   sciplot/sciplot: 692
   scottt/debugbreak: 682
   sctplab/usrsctp: 762
@@ -1443,6 +1487,7 @@ repositories:
   sebsjames/maths: 11
   secure-software-engineering/phasar: 1057
   sedeniono/tiny-optional: 155
+  sekrit-twc/zimg: 476
   seladb/pcapplusplus: 3138
   seleznevae/libfort: 536
   selmf/unarr: 90
@@ -1459,10 +1504,10 @@ repositories:
   shader-slang/slang: 5647
   sharkdp/dbg-macro: 3231
   sheredom/utf8.h: 1973
-  shiftmediaproject/gnutls: 24
   shiftmediaproject/libgcrypt: 31
   shiftmediaproject/libgpg-error: 6
   shiftmediaproject/vsyasm: 63
+  signalsmith-audio/linear: 34
   silentbicycle/greatest: 1538
   silnrsi/graphite: 188
   silverlan/pragma: 249
@@ -1486,12 +1531,14 @@ repositories:
   slavenf/sfl-library: 149
   slembcke/chipmunk2d: 2407
   slendidev/smath: 8
+  slickquant/alpaca-cpp: 3
   slickquant/coinbase-advanced-cpp: 5
   slickquant/hyperliquid-cpp: 3
   slickquant/slick-dynamic-buffer: 0
   slickquant/slick-logger: 5
   slickquant/slick-net: 3
   slickquant/slick-object-pool: 2
+  slickquant/slick-perfmon: 2
   slickquant/slick-queue: 6
   slickquant/slick-shm: 0
   slickquant/slick-socket: 3
@@ -1531,7 +1578,6 @@ repositories:
   steve-downey/specgen: 1
   steve-downey/transcode: 1
   steve-downey/tree_algorithms: 0
-  steveire/grantlee: 143
   stevemk14ebr/polyhook_2_0: 1897
   stevenan233/rocket-engine: 1
   stevengj/nlopt: 2274
@@ -1551,6 +1597,7 @@ repositories:
   stripe2933/vk-gltf-viewer: 129
   stripe2933/vku: 4
   suikasibyl/sibylengine2023: 69
+  sunrisepeak/mcpp-language-server: 28
   superg/redumper: 495
   sushant-wayal/stringhash: 0
   svaarala/duktape: 6209
@@ -1562,6 +1609,8 @@ repositories:
   syoyo/tinyexr: 831
   syoyo/tinygltf: 2526
   systemd/systemd: 16693
+  szcompressor/sz3: 175
+  talesm/sdl3pp: 53
   tanakh/cmdline: 1224
   tankos/sfgui: 449
   taocpp/pegtl: 2158
@@ -1580,9 +1629,10 @@ repositories:
   tdlib/td: 9097
   team-charls/charls: 221
   team-charls/jpegls-wic-codec: 13
+  teamhypersomnia/rectpack2d: 670
   tehreer/sheenbidi: 217
+  tencent/bqlog: 757
   tencent/ncnn: 23826
-  tensorflow/tensorflow: 199741
   teschnei/lotus-engine: 15
   teslamotors/fixed-containers: 461
   tesseract-ocr/tesseract: 76523
@@ -1642,9 +1692,9 @@ repositories:
   uclouvain/openjpeg: 1111
   ulfjack/ryu: 1338
   ultimaker/libarcus: 78
+  ultravideo/kvazaar: 974
   ultravideo/uvg266: 293
   unetworking/usockets: 1494
-  uni-algo/uni-algo: 328
   unicorn-engine/unicorn: 9323
   unidata/netcdf-c: 603
   unidata/netcdf-cxx4: 152
@@ -1658,6 +1708,7 @@ repositories:
   upa-url/upa: 25
   upc-virvig/sdflib: 67
   uscilab/cereal: 4708
+  usnavalresearchlaboratory/simdissdk: 149
   utelle/wxchartdir: 44
   uwebsockets/uwebsockets: 18975
   uxlfoundation/onetbb: 6745
@@ -1680,14 +1731,16 @@ repositories:
   vincentlaucsb/classify_scalar: 2
   vincentlaucsb/csv-parser: 1126
   vinniefalco/luabridge: 1782
+  vins-z/backtesting-engine: 2
   virustotal/yara: 9868
   vit-vit/ctpl: 2034
+  vitaut/zmij: 474
   vladimirshaleev/ipaddress: 13
   vmt/udis86: 1079
   vowpalwabbit/vowpal_wabbit: 8720
   vpetrigo/smf: 2
-  vrtulka23/scinumtools3: 0
   vsg-dev/vsgimgui: 71
+  vsg-dev/vsgpoints: 38
   vsg-dev/vsgqt: 64
   vsg-dev/vsgxchange: 104
   vtraag/libleidenalg: 34
@@ -1727,9 +1780,11 @@ repositories:
   wpilibsuite/allwpilib: 1302
   wqking/eventpp: 1684
   wren-lang/wren: 8130
+  wukongim/wukongeasysdk-cpp: 0
   wx257osn2/qoixx: 40
   wxwidgets/wxwidgets: 7267
   x509cert/banned: 99
+  xdimon/soralog: 25
   xhawk18/promise-cpp: 696
   xiaoyang-sde/co-uring-http: 164
   xiaoyeli/superlu: 332
@@ -1759,12 +1814,14 @@ repositories:
   yaaz/vulkanmemoryallocator-hpp: 100
   yaml/libyaml: 1158
   yasm/yasm: 1482
+  yazilimperver/sdl-painter: 20
   ybainier/hypodermic: 605
   ybalrid/kissnet: 252
   yexuanxiao/deque: 8
   yexuanxiao/rfc4648-base64: 4
   yhirose/cpp-httplib: 16748
   yhirose/cpp-peglib: 1062
+  yhirose/cpp-unicodelib: 148
   yoctopuce/yoctolib_cpp: 12
   yookax/jvm.cc: 35
   yse/easy_profiler: 2371

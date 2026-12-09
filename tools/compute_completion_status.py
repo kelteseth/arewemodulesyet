@@ -92,14 +92,15 @@ def load_historical_data() -> list[dict]:
 
 
 def load_excluded_c_libraries(content: str | None) -> set[str]:
-    """Load the set of C library names to exclude from tracking."""
+    """Load C library exclusions for historical vcpkg snapshots."""
     if not content:
         return set()
     
     try:
-        data = yaml.safe_load(StringIO(content))
-        if data and "libraries" in data:
-            return set(data["libraries"])
+        data = yaml.safe_load(StringIO(content)) or {}
+        libraries = set(data.get("libraries") or [])
+        libraries.update(data.get("historical_libraries") or [])
+        return libraries
     except Exception:
         pass
     return set()

@@ -61,7 +61,7 @@ libraries:
 - libressl
 - nettle
 - libgcrypt
-- libgpg-error
+- libgpg-error # GnuPG error library (C 55.7%)
 - argon2
 - s2n
 
@@ -133,7 +133,7 @@ libraries:
 - glib
 - dbus
 - libcap
-- liburing
+- liburing # io_uring library (C 94.1%)
 - cpuinfo
 - zycore
 
@@ -222,9 +222,7 @@ libraries:
 - xxhash # Extremely fast hash algorithm (C 93.4%)
 - libfuse # Filesystem in Userspace (C 65.9%)
 - libidn2 # Internationalized Domain Names (C 65.7%)
-- liburing # io_uring library (C 94.1%)
 - libepoxy # OpenGL function pointer management (C 71.6%)
-- libgpg-error # GnuPG error library (C 55.7%)
 - pthreads
 - pthreadpool
 - libdivide
@@ -239,7 +237,6 @@ libraries:
 # Threading libraries
 - pthread
 - pthread-stubs
-- tinycthread
 
 # Serialization
 - msgpack-c
@@ -332,7 +329,6 @@ libraries:
 - jasper
 - jbig2dec
 - kcp
-- keccak-tiny
 - kubazip
 - kubernetes
 - lcms
@@ -431,7 +427,6 @@ libraries:
 - portmidi
 - projectm-eval
 - qcbor
-- qnnpack
 - raygui
 - readline-win32
 - resultlib
@@ -445,7 +440,6 @@ libraries:
 - septag-dmon
 - sfsexp
 - shiftmedia-libgcrypt
-- shiftmedia-libgnutls
 - shiftmedia-libgpg-error
 - simage
 - simde
@@ -482,3 +476,10 @@ libraries:
 - yasm
 - zix
 - zyre
+
+# Ports removed from vcpkg that still count as exclusions in historical snapshots.
+historical_libraries:
+- keccak-tiny
+- qnnpack
+- shiftmedia-libgnutls
+- tinycthread

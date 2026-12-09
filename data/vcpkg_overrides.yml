@@ -11,6 +11,58 @@
 # - ❌ No support planned (tracking issue was closed)
 
 ports:
+- name: dpp
+  homepage: https://github.com/brainboxdotcc/DPP
+  import_statement: dpp
+  modules_support_date: 2026-10-25
+  status: ✅
+  tracking_issue: https://github.com/brainboxdotcc/DPP/commit/9eb685b07e9b1bbed7332d606b9f464060931f44
+- name: effolkronium-random
+  homepage: https://github.com/ilqvya/random
+  import_statement: ilqvya.random
+  modules_support_date: 2026-10-11
+  status: ✅
+  tracking_issue: https://github.com/ilqvya/random/commit/f6e8178ddb9d9157084013426f0f6528dcd148ac
+- name: aurora-au
+  import_statement: au
+  modules_support_date: 2026-09-28
+  status: ✅
+  tracking_issue: https://github.com/aurora-opensource/au/commit/b3d03c84e71237e2bff450a0a4a2278b2befe320
+- name: nyan-lang
+  import_statement: nyan
+  modules_support_date: 2026-10-17
+  status: ✅
+  tracking_issue: https://github.com/SFTtech/nyan/commit/de28ee79f0b63c94cb43faae5f9d6d288fd873be
+- name: ng-log
+  homepage: https://github.com/ng-log/ng-log
+  import_statement: nglog.experimental
+  modules_support_date: 2026-10-26
+  status: ✅
+  tracking_issue: https://github.com/ng-log/ng-log/commit/9d5a9805b8d0623036c9a94e407ad83c2ff78db7
+- name: mimicpp
+  import_statement: mimicpp
+  modules_support_date: 2025-06-26
+  status: ✅
+  tracking_issue: https://github.com/DNKpp/mimicpp/commit/f63fd234f0131f8a2466a3b9c2ff7b5a2dcfb873
+- name: intrusive-shared-ptr
+  import_statement: isptr
+  modules_support_date: 2024-08-17
+  status: ✅
+  tracking_issue: https://github.com/gershnik/intrusive_shared_ptr/commit/d5dc4a60e5fc5901ddd1bdeaf1382655090de78e
+- name: bqlog
+  homepage: https://github.com/Tencent/BqLog
+  import_statement: bq.log
+  modules_support_date: 2026-10-11
+  status: ✅
+  tracking_issue: https://github.com/Tencent/BqLog/releases/tag/Release_2.7.0
+- name: tabulate
+  # The module landed on upstream master after the v2.2 release.
+  homepage: https://github.com/p-ranav/tabulate
+  import_statement: tabulate
+  modules_support_date: 2026-11-22
+  status: ✅
+  current_min_cpp_version: 11
+  tracking_issue: https://github.com/p-ranav/tabulate/commit/4b45e4bd199efd32268632538ed9fafb7d53804f
 - name: fmt
   import_statement: fmt
   modules_support_date: 2022-10-11
@@ -234,8 +286,10 @@ ports:
   status: ✅
   tracking_issue: https://github.com/ArthurSonzogni/FTXUI/pull/1015
 - name: asio-grpc
-  status: ⚠️
-  tracking_issue: https://github.com/Tradias/asio-grpc/issues/119
+  import_statement: asio_grpc
+  modules_support_date: 2026-03-29
+  status: ✅
+  tracking_issue: https://github.com/Tradias/asio-grpc/pull/138
 - name: nlohmann-json
   import_statement: nlohmann.json
   modules_support_date: 2025-06-29

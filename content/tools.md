@@ -47,6 +47,7 @@
 | Tool               | C++20 Modules | Info |
 |--------------------|---------------|------|
 | Clangd             | ✅  | [C++20 Modules in clangd](https://chuanqixu9.github.io/c++/2025/12/03/Clangd-support-for-Modules.en.html) |
+| clice              | ✅  | [Named modules and cached module interfaces](https://github.com/clice-io/clice) |
 | vscode-cmake-tools | ❌            | [Issue Link](https://github.com/microsoft/vscode-cmake-tools/issues/3335) |
 | mcpp-language-server (mcppls) | ✅ | [C++20/23 Modules: GCC, Clang, MSVC & MinGW](https://github.com/Sunrisepeak/mcpp-language-server) |
 
