@@ -451,7 +451,7 @@ ports:
   homepage: https://github.com/jbaldwin/libcoro
   tracking_issue: https://github.com/jbaldwin/libcoro/pull/447
 - name: cpr
-  status: ⚙️
+  status: ✅
   import_statement: cpr
   homepage: https://github.com/libcpr/cpr
   tracking_issue: https://github.com/libcpr/cpr/pull/1288
