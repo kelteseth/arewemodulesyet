@@ -453,6 +453,7 @@ ports:
 - name: cpr
   status: ✅
   import_statement: cpr
+  modules_support_date: 2026-12-20
   homepage: https://github.com/libcpr/cpr
   tracking_issue: https://github.com/libcpr/cpr/pull/1288
 - name: upa-url
